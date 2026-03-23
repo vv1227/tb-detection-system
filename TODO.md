@@ -1,0 +1,1 @@
+- [x] Step 1: Run install_deps.bat to install backend (pip) and frontend (npm) dependencies. (Executed)&#10;- [x] Step 2: Run run_backend.bat to start Flask backend server. (Executed)&#10;- [x] Step 3: Run run_frontend.bat to start Vite frontend dev server. (Executed)

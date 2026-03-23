@@ -1,0 +1,14 @@
+flask
+flask-sqlalchemy
+flask-cors
+tensorflow
+numpy
+opencv-python
+pillow
+scikit-learn
+joblib
+shap
+matplotlib
+PyJWT
+reportlab
+werkzeug
